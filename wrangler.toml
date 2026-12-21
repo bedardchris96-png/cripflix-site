@@ -1,0 +1,13 @@
+name = "cripflix-premiere"
+main = "premiere.mjs"
+compatibility_date = "2026-01-01"
+workers_dev = false
+preview_urls = false
+routes = [
+  { pattern = "cripflix.org/static/cripflix-premiere.svg*", zone_name = "cripflix.org" },
+  { pattern = "cripflix.org/static/portal.css*", zone_name = "cripflix.org" }
+]
+[[rules]]
+type = "Text"
+globs = ["**/*.svg"]
+fallthrough = true
